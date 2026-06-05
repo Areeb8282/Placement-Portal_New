@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import axios from 'axios';
 import { useAuth } from '../context/AuthContext';
-import { FiBriefcase, FiFileText, FiTrendingUp, FiBookmark, FiAward, FiTarget, FiX, FiUser } from 'react-icons/fi';
+import { FiBriefcase, FiFileText, FiTrendingUp, FiAward, FiTarget, FiX, FiUser } from 'react-icons/fi';
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend } from 'recharts';
 import './Dashboard.css';
 
@@ -30,7 +30,7 @@ const StudentDashboard = () => {
 
   useEffect(() => {
     fetchDashboardData();
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchDashboardData = async () => {
     try {

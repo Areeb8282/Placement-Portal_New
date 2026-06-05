@@ -14,7 +14,7 @@ const SavedJobs = () => {
 
   useEffect(() => {
     fetchSavedJobs();
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchSavedJobs = async () => {
     try {

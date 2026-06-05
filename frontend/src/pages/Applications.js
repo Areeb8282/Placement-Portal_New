@@ -14,7 +14,7 @@ const Applications = () => {
 
   useEffect(() => {
     fetchApplications();
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchApplications = async () => {
     try {

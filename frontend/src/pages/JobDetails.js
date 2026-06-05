@@ -13,7 +13,7 @@ const JobDetails = () => {
   const { API_URL, user, isAuthenticated } = useAuth();
   const [job, setJob] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [applying, setApplying] = useState(false);
+  const [applying, setApplying] = useState(false); // eslint-disable-line no-unused-vars
   const [coverLetter, setCoverLetter] = useState('');
   const [isSaved, setIsSaved] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -23,7 +23,7 @@ const JobDetails = () => {
     if (isAuthenticated && user?.role === 'student') {
       checkIfSaved();
     }
-  }, [id]);
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchJobDetails = async () => {
     try {

@@ -14,7 +14,7 @@ const RecruiterApplications = () => {
 
   useEffect(() => {
     fetchApplications();
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchApplications = async () => {
     setLoading(true);

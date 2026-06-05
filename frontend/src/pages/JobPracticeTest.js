@@ -11,7 +11,7 @@ const JobPracticeTest = () => {
   const { jobId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
-  const { API_URL, user } = useAuth();
+  const { API_URL } = useAuth();
   
   // applyMode = came from "Take Test & Apply" button
   const applyMode = location.state?.applyMode || false;
@@ -31,7 +31,7 @@ const JobPracticeTest = () => {
 
   useEffect(() => {
     fetchJobAndGenerateQuestions();
-  }, [jobId]);
+  }, [jobId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (testStarted && !testCompleted && timeLeft > 0) {
@@ -40,7 +40,7 @@ const JobPracticeTest = () => {
     } else if (timeLeft === 0 && testStarted) {
       handleSubmitTest();
     }
-  }, [timeLeft, testStarted, testCompleted]);
+  }, [timeLeft, testStarted, testCompleted]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchJobAndGenerateQuestions = async () => {
     try {

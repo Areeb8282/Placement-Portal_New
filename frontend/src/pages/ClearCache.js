@@ -1,8 +1,7 @@
 import React, { useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 
 const ClearCache = () => {
-  const navigate = useNavigate();
+  // useNavigate is not used here since redirect is done via window.location.href
 
   useEffect(() => {
     // Clear everything

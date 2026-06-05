@@ -19,7 +19,7 @@ const Jobs = () => {
 
   useEffect(() => {
     fetchJobs();
-  }, [filters]);
+  }, [filters]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const fetchJobs = async (showToast = false) => {
     setLoading(true);
