@@ -176,6 +176,7 @@ PORT=5000
 NODE_ENV=production
 ```
 
+
 ### Frontend (.env)
 ```
 REACT_APP_API_URL=your_backend_url
@@ -183,7 +184,7 @@ REACT_APP_API_URL=your_backend_url
 
 ## 👨‍💻 Author
 
-BCA Student Project - 2026
+Areeb Ansari
 
 ## 📄 License
 
